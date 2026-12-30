@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>刚刚好工具箱 · 使用支持</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#193f38;--green:#0e624e;--gold:#975721;--line:#e7dfcf}
+body{margin:0;background:#f9f7ed;color:var(--ink);font:17px/1.8 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main{width:min(100% - 36px,740px);margin:0 auto;padding:max(26px,env(safe-area-inset-top)) 0 max(44px,env(safe-area-inset-bottom))}
+header,nav,header div,footer{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:10px}
+header div{gap:12px;font-weight:800;font-size:22px;letter-spacing:.04em}
+img{border-radius:23%;display:block}
+a{font-size:16px;font-weight:650;color:var(--green);text-underline-offset:4px}
+nav a,footer a,aside a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}
+.shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:-6px 0 23px}
+.shortcuts a{border-radius:13px;background:#e5f1e8;color:#0b5645;justify-content:center;padding:0 16px;text-decoration:none}
+.shortcuts a:focus-visible,.shortcuts a:hover{outline:2px solid var(--green);outline-offset:1px;text-decoration:underline}
+:target:is(section,aside){scroll-margin-top:12px}
+:target h2:first-child{color:#0b624b}
+@media(max-width:520px){.shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}.shortcuts a{font-size:16px;padding:0 6px}}
+.draft{color:#7a461e;border:1px solid #e7c890;background:#fff2d9;border-radius:12px;padding:9px 14px;font-size:15px;margin:24px 0 0}
+h1{margin:35px 0 12px;font-size:clamp(32px,6vw,42px);letter-spacing:.03em;line-height:1.28}
+.lead{margin:0 0 25px;color:#49665a;font-size:18px}
+article{border:1px solid var(--line);border-radius:23px;background:#fffef9;padding:3px clamp(18px,5vw,34px)}
+section{padding:25px 0 24px;position:relative}
+section+section{border-top:1px solid var(--line)}
+h2{margin:0 0 7px;font-size:20px;line-height:1.5;display:flex;align-items:baseline;gap:12px}
+h2 span{font:600 15px/1.5 ui-rounded,system-ui;color:var(--gold);font-variant-numeric:tabular-nums}
+p{margin:0;color:#3f524c}section p{margin-left:31px}
+section p+p{margin-top:6px}section p a{display:inline-flex;align-items:center;min-height:44px}
+aside{background:#e5f1e8;border-radius:19px;padding:23px 29px;margin-top:18px}
+aside p+p{margin-top:9px}
+footer{margin-top:15px;font-size:15px;color:#4c635c}
+@media(max-width:520px){main{width:calc(100% - 28px)}header div{font-size:21px}body{font-size:16px}h2{font-size:18px;gap:8px}section p{margin-left:0}section{padding:20px 0}aside{padding:19px}h1{margin-top:27px}.lead{font-size:17px}footer{flex-wrap:wrap}}
+@media print{html body{background:white}nav,footer a{display:none}section,aside{break-inside:avoid}main{width:100%}}
+</style>
+</head>
+<body>
+<main id="begin">
+<header><div><img width="49" height="49" alt="" src="data:image/png;base64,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">刚刚好工具箱</div><nav aria-label="相关页面"><a href="privacy.html">隐私政策</a></nav></header>
+
+<h1>使用支持</h1>
+<p class="lead">第一次使用可以先点首页“试用材料”，也可以直接到“材料扫描包”或“家具试摆”打开示例。以下步骤适用于 iPhone 和 iPad。</p>
+<nav class="shortcuts" aria-label="常见问题"><a href="#p1">照片转 PDF</a><a href="#p2">找回文件</a><a href="#p4">换机备份</a><a href="#p7">恢复购买</a><a href="#contact">联系开发者</a></nav>
+<article><section id="p1" tabindex="-1"><h2><span>01</span>怎样把多张照片交成一份 PDF？</h2><p>打开“材料扫描包”，选择“相册 / 文件”或“拍照”。确认纸张四角和页序，填好大小上限，点“检查并导出”。放大看清文字和印章后，点“保存 PDF”，在系统分享面板选“存储到文件”。</p><p>先用“用示例试试看”可以体验两页合并，无需提供自己的材料。输出为图片型 PDF。</p></section><section id="p2" tabindex="-1"><h2><span>02</span>文件存在哪里？取消后能再试吗？</h2><p>选过“存储到文件”时，请在系统“文件”应用里按保存位置或文件名查找。只打开分享面板不会自动保存。取消后可以返回再导出。离开工具前先打开成品检查一遍。</p></section><section id="p3" tabindex="-1"><h2><span>03</span>家具到底放不放得下？</h2><p>进“家具试摆”，点“看示例”看床和衣柜的余量。换成实际尺寸时，空间量净宽和净深，家具量最外沿。试算只反映占地，门扇、走道和搬入路线请现场再量。报价要核对计价范围。</p></section><section id="p4" tabindex="-1"><h2><span>04</span>换机或重装，怎样保住方案？</h2><p>在“我的方案”找到需要保留的方案，选“转移”并导出“备份文件”。把副本存到能在新设备打开的位置，确认导入成功再清理旧设备。普通备份不加密，不包含房间参照图。班表和家居方案不会通过本工具自动同步。</p><p>如果出现恢复提示，请先保留原件并导出恢复包，暂时不要重置。办公文件、工时和租房交接内容请在离开工具前单独导出。</p></section><section id="p5" tabindex="-1"><h2><span>05</span>拍照或选文件没有成功？</h2><p>可先用示例检查。拍照受限时，到系统设置查看应用相机权限，也可以改用已存照片。云盘里的文件请先下载到设备。如空间不足，请先保存重要资料再清理。</p></section><section id="p6" tabindex="-1"><h2><span>06</span>试用怎样计次？</h2><p>收纳寻物、抽屉拼盒、一起有空、工时核对一直免费。其余 16 个工具各有 1 次独立试用，互不占用。例如用材料扫描包完成一份 PDF 后，按表改名仍然可以免费完成一份。</p><p>办公与文件的每个工具可免费完成 1 份，系统回报导出成功时计入。本轮修改和重复导出免费。清空、新建或离开工具后重新制作算新的一份。</p><p>家居与装修的每个工具可免费完成 1 套。存到“我的方案”或成功导出时计入。同一套可以继续修改，租房交接仅限本轮。填写、预览、取消分享、备份方案和密封袋解封不扣次数。要用同一工具制作新的成品时，可以一次买断该类别的全部工具。</p></section><section id="p7" tabindex="-1"><h2><span>07</span>换机后还要买一遍吗？</h2><p>办公与文件、家居与装修分别一次买断，不自动续费。购买前可在首页“试用与购买”查看各类工具和 App Store 当地价格。使用原 Apple 账户登录 App Store，再点“试用与购买”中的“恢复购买”。没有显示已购时先检查账户和网络，请勿重复付款。</p><p>购买权益和文件是两件事。恢复购买不能找回本机材料。换机前请单独备份方案，已导出的成品也要自行保管。退款或撤销后，对应的买断权益会随 Apple 的核验结果更新。</p></section><section id="p8" tabindex="-1"><h2><span>08</span>密封袋忘了口令怎么办？</h2><p>开发者没有口令副本，无法帮你恢复。请另行保管口令，保留原始材料，先用小样验证可以打开。不要把口令和文件一起交给他人。</p></section></article>
+<aside id="contact" tabindex="-1"><h2>联系开发者</h2><p>开发者　WENZHI XU</p><p>客服邮箱　<a href="mailto:justrighttoolbox@163.com">justrighttoolbox@163.com</a></p><p>反馈时请说明设备型号、系统版本、工具名称、操作步骤和你看到的结果。请用虚构材料复现，不要附口令或个人资料。</p></aside>
+<footer><span>刚刚好工具箱 · iPhone 与 iPad 版 · 生效日期 2026-12-30</span><a href="#begin">回到顶部</a></footer>
+</main>
+</body>
+</html>
